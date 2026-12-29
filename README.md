@@ -29,7 +29,6 @@ Valuing a house manually is difficult and prone to bias. This project builds an 
 ## 📁 Project Files
 - `House_Price_Voting_Regression.ipynb`: the full analysis and model
 - `kc_house_data.csv`: the dataset
-- `house_price_model.pkl`: saved model and preprocessing objects, created when the notebook runs
 
 ## 🛠️ Tech Stack
 Python, pandas, numpy, matplotlib, seaborn, scikit-learn, XGBoost, SHAP, joblib, Jupyter Notebook / Google Colab
